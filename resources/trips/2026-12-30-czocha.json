@@ -1,0 +1,28 @@
+{
+  "name": "Zamek Czocha, grudzień 2026",
+  "tags": [],
+  "breweries": [
+    {
+      "name": "Dom Piwny Stankowice",
+      "visited": "2026-12-30",
+      "location": {
+        "country": "pl",
+        "city": "Stankowice",
+        "address": "Stankowice 62",
+        "coordinates": {
+          "lat": 51.003042024273604,
+          "lng": 15.315073735584647
+        }
+      },
+      "tags": [
+        "browar",
+        "obejrzany sprzęt",
+        "degustacja na miejscu",
+        "mikrobrowar",
+        "spotkanie z piwowarem",
+        "degustacja z tanka",
+        "województwo dolnośląskie"
+      ]
+    }
+  ]
+}
